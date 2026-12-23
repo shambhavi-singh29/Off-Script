@@ -23,21 +23,21 @@
 Launch a timed interview room with a starter coding problem or join an active session using a 6-character room code as either an **Interviewer** or **Candidate**.
 
 <p align="center">
-  <img src="screenshots/lobby.png" alt="OffScript Lobby and Role Selection" width="100%" />
+  <img src="OffScript-upload/screenshots/lobby.png.png" alt="OffScript Lobby and Role Selection" width="100%" />
 </p>
 
 ### 2. Live Collaborative Studio & Private Rubric Drawer
 Split-screen workspace pairing a synced code editor and sandboxed JavaScript console on the left with docked 1-on-1 WebRTC video tiles, live chat, and an interviewer-only scoring rubric & hints drawer on the right.
 
 <p align="center">
-  <img src="screenshots/studio.png" alt="OffScript Live Collaborative Studio and Private Rubric" width="100%" />
+  <img src="OffScript-upload/screenshots/studio.png.png" alt="OffScript Live Collaborative Studio and Private Rubric" width="100%" />
 </p>
 
 ### 3. Structured Evaluation & Feedback Brief
 Compile rubric scores, hiring recommendation, summary notes, and the candidate's final code snapshot into a print-ready PDF or downloadable Markdown (`.md`) report.
 
 <p align="center">
-  <img src="screenshots/feedback-brief.png" alt="OffScript Structured Evaluation Feedback Brief" width="100%" />
+  <img src="OffScript-upload/screenshots/feedback-brief.png.png" alt="OffScript Structured Evaluation Feedback Brief" width="100%" />
 </p>
 
 ---
@@ -100,7 +100,7 @@ flowchart LR
 
 ```bash
 git clone [https://github.com/shambhavi-singh29/Off-Script.git](https://github.com/shambhavi-singh29/Off-Script.git)
-cd Off-Script
+cd Off-Script/OffScript-upload
 ```
 
 ### 2. Start the Backend (`http://localhost:8080`)
@@ -133,26 +133,26 @@ npm run dev
 
 ```text
 Off-Script/
-├── backend/
-│   ├── data/
-│   │   └── problems.js            # Curated coding problems, starter code & interviewer hints
-│   ├── server.js                  # Express API, VM code runner, Socket.io & WebRTC signaling
-│   └── package.json
-├── frontend/
-│   ├── index.html
-│   └── src/
-│       ├── api.js                 # REST API helper for problems, rooms & sandbox execution
-│       ├── App.jsx                # Lobby-to-Studio session router
-│       ├── index.css              # Warm alabaster white & studio teal theme + print styles
-│       └── components/
-│           ├── Lobby.jsx          # Role selection, room creation & room-code join
-│           ├── Studio.jsx         # Split-pane editor, console, timer, chat & private rubric
-│           ├── VideoDock.jsx      # Docked WebRTC video tiles, mute/cam & screen sharing
-│           └── FeedbackModal.jsx  # Printable PDF & downloadable Markdown feedback brief
-├── screenshots/
-│   ├── lobby.png
-│   ├── studio.png
-│   └── feedback-brief.png
-├── .gitignore
+├── OffScript-upload/
+│   ├── backend/
+│   │   ├── data/
+│   │   │   └── problems.js            # Curated coding problems, starter code & interviewer hints
+│   │   ├── server.js                  # Express API, VM code runner, Socket.io & WebRTC signaling
+│   │   └── package.json
+│   ├── frontend/
+│   │   ├── index.html
+│   │   └── src/
+│   │       ├── api.js                 # REST API helper for problems, rooms & sandbox execution
+│   │       ├── App.jsx                # Lobby-to-Studio session router
+│   │       ├── index.css              # Warm alabaster white & studio teal theme + print styles
+│   │       └── components/
+│   │           ├── Lobby.jsx          # Role selection, room creation & room-code join
+│   │           ├── Studio.jsx         # Split-pane editor, console, timer, chat & private rubric
+│   │           ├── VideoDock.jsx      # Docked WebRTC video tiles, mute/cam & screen sharing
+│   │           └── FeedbackModal.jsx  # Printable PDF & downloadable Markdown feedback brief
+│   └── screenshots/
+│       ├── lobby.png.png
+│       ├── studio.png.png
+│       └── feedback-brief.png.png
 └── README.md
 ```
