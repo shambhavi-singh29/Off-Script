@@ -2,9 +2,9 @@
 
 # OffScript
 
-**Real-Time 1-on-1 Technical Mock-Interview & Collaborative Evaluation Studio**
+### Real-Time 1-on-1 Technical Mock-Interview & Collaborative Evaluation Studio
 
-Pair peer-to-peer WebRTC video and screen sharing with a live Socket.io collaborative code editor, sandboxed JavaScript execution, role-isolated interviewer scoring rubrics, and one-click exportable Feedback Briefs.
+*Pair peer-to-peer WebRTC video and screen sharing with a live Socket.io collaborative code editor, sandboxed JavaScript execution, role-isolated interviewer scoring rubrics, and one-click exportable Feedback Briefs.*
 
 <p>
   <img src="https://img.shields.io/badge/React-Vite-0F766E?style=for-the-badge&logo=react&logoColor=white" alt="React + Vite" />
@@ -22,17 +22,23 @@ Pair peer-to-peer WebRTC video and screen sharing with a live Socket.io collabor
 ### 1. Studio Lobby & Role Selection
 Launch a timed interview room with a starter coding problem or join an active session using a 6-character room code as either an **Interviewer** or **Candidate**.
 
-![OffScript Lobby](screenshots/lobby.png)
+<p align="center">
+  <img src="screenshots/lobby.png" alt="OffScript Lobby and Role Selection" width="100%" />
+</p>
 
 ### 2. Live Collaborative Studio & Private Rubric Drawer
 Split-screen workspace pairing a synced code editor and sandboxed JavaScript console on the left with docked 1-on-1 WebRTC video tiles, live chat, and an interviewer-only scoring rubric & hints drawer on the right.
 
-![OffScript Live Studio](screenshots/studio.png)
+<p align="center">
+  <img src="screenshots/studio.png" alt="OffScript Live Collaborative Studio and Private Rubric" width="100%" />
+</p>
 
 ### 3. Structured Evaluation & Feedback Brief
 Compile rubric scores, hiring recommendation, summary notes, and the candidate's final code snapshot into a print-ready PDF or downloadable Markdown (`.md`) report.
 
-![OffScript Feedback Brief](screenshots/feedback-brief.png)
+<p align="center">
+  <img src="screenshots/feedback-brief.png" alt="OffScript Structured Evaluation Feedback Brief" width="100%" />
+</p>
 
 ---
 
@@ -126,7 +132,7 @@ npm run dev
 ## Project Structure
 
 ```text
-OffScript/
+Off-Script/
 ├── backend/
 │   ├── data/
 │   │   └── problems.js            # Curated coding problems, starter code & interviewer hints
